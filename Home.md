@@ -7,13 +7,14 @@ Welcome to the documentation for the Restaurant API. This documentation provides
 1. [Introduction](#introduction)
 2. [Authentication](#authentication)
 3. [Error Handling](#error-handling)
-4. [User Management](#user-management)
-5. [Menu Item Categories](#menu-item-categories)
-6. [Menu Items](#menu-items)
-7. [Tables](#tables)
-8. [Repository](#repository)
-9. [Entity Configuration](#entity-configuration)
-10. [Global Exception Handling](#global-exception-handling)
+4. [API Azure Deployment](#api-azure-deployment)
+5. [User Management](#user-management)
+6. [Menu Item Categories](#menu-item-categories)
+7. [Menu Items](#menu-items)
+8. [Tables](#tables)
+9. [Repository](#repository)
+10. [Entity Configuration](#entity-configuration)
+11. [Global Exception Handling](#global-exception-handling)
 
 ## Introduction <a name="introduction"></a>
 
@@ -31,7 +32,7 @@ The API follows a consistent error response format. When an error occurs, the AP
 - `Message`: A brief description of the error.
 - `Title`: A title indicating the type of error.
 
-## API Azure Deployment
+## API Azure Deployment <a name="api-azure-deployment"></a>
 
 I have deployed my project to Azure! Those who want to use my project can access it from [here](https://restaurantfinalapi20230826185939.azurewebsites.net/).
 

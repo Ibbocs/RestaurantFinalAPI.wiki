@@ -31,6 +31,14 @@ The API follows a consistent error response format. When an error occurs, the AP
 - `Message`: A brief description of the error.
 - `Title`: A title indicating the type of error.
 
+## API Azure Deployment
+
+I have deployed my project to Azure! Those who want to use my project can access it from [here](https://restaurantfinalapi20230826185939.azurewebsites.net/).
+
+Please note that you should fill in the remaining part of the URL yourself.
+
+Example: `https://restaurantfinalapi20230826185939.azurewebsites.net/api/Table/GetAllTable?isDelete=false`
+
 ## User Management <a name="user-management"></a>
 
 The `UserController` provides endpoints for managing users, their roles, and user-related operations. Here are some key endpoints:

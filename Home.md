@@ -8,13 +8,14 @@ Welcome to the documentation for the Restaurant API. This documentation provides
 2. [Authentication](#authentication)
 3. [Error Handling](#error-handling)
 4. [API Azure Deployment](#api-azure-deployment)
-5. [User Management](#user-management)
-6. [Menu Item Categories](#menu-item-categories)
-7. [Menu Items](#menu-items)
-8. [Tables](#tables)
-9. [Repository](#repository)
-10. [Entity Configuration](#entity-configuration)
-11. [Global Exception Handling](#global-exception-handling)
+5. [API Swagger UI](#api=swagger-ui)
+6. [User Management](#user-management)
+7. [Menu Item Categories](#menu-item-categories)
+8. [Menu Items](#menu-items)
+9. [Tables](#tables)
+10. [Repository](#repository)
+11. [Entity Configuration](#entity-configuration)
+12. [Global Exception Handling](#global-exception-handling)
 
 ## Introduction <a name="introduction"></a>
 
@@ -39,6 +40,10 @@ I have deployed my project to Azure! Those who want to use my project can access
 Please note that you should fill in the remaining part of the URL yourself.
 
 Example: `https://restaurantfinalapi20230826185939.azurewebsites.net/api/Table/GetAllTable?isDelete=false`
+
+## API Swagger UI <a name="api-swagger-ui"></a>
+
+Explore and interact with our API effortlessly using Swagger! Access the API documentation through the [Swagger UI link](https://restaurantfinalapi20230826185939.azurewebsites.net/swagger/index.html). Swagger provides an intuitive interface to test endpoints, review request payloads, and view response data. Simplify your API experience with Swagger and discover seamless ways to integrate with our services.
 
 ## User Management <a name="user-management"></a>
 

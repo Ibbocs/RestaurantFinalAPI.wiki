@@ -8,7 +8,7 @@ Welcome to the documentation for the Restaurant API. This documentation provides
 2. [Authentication](#authentication)
 3. [Error Handling](#error-handling)
 4. [API Azure Deployment](#api-azure-deployment)
-5. [API Swagger UI](#api=swagger-ui)
+5. [API Swagger UI](#api-swagger-ui)
 6. [User Management](#user-management)
 7. [Menu Item Categories](#menu-item-categories)
 8. [Menu Items](#menu-items)
